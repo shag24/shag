@@ -90,3 +90,21 @@ await leapwork.step("Click the Reset button in the user search form", async () =
     // Click button "Reset"
     await page.getByRole('button', { name: 'Reset' }).click();
 }, { action: "click", relativeXpath: ".//div/div[1]/div[2]/form/div[2]/button[1]" });
+
+// ai-studio-step-id: pw1g06dcd0
+await leapwork.step("Click the Add button on the System Users page", async () => {
+    // Click button " Add"
+    await page.getByRole('button', { name: ' Add' }).click();
+}, { action: "click", relativeXpath: ".//div[2]/div[2]/div/div[2]/div[1]/button" });
+
+// ai-studio-step-id: pwg77c0i00
+await leapwork.step("Click the User Role dropdown arrow", async () => {
+    // Click i
+    await page.locator('.oxd-icon.bi-caret-up-fill').click();
+}, { action: "click", relativeXpath: ".//div/div[2]/div/div[1]/div[2]/i" });
+
+// ai-studio-step-id: pwq7wb4z00
+await leapwork.step("Click the Status dropdown arrow to view the available options", async () => {
+    // Click i
+    await page.locator('.oxd-icon.bi-caret-up-fill').click();
+}, { action: "click", relativeXpath: ".//div/div[2]/div/div[1]/div[2]/i" });
