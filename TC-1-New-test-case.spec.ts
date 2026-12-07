@@ -3,6 +3,9 @@ import { leapwork } from "./leapwork";
 leapwork.variables.set("username", "Admin", leapwork.storage.LOCAL);
 const lw__username = leapwork.variables.get("username", leapwork.storage.LOCAL) as string;
 
+leapwork.variables.set("typeForHints", "abh", leapwork.storage.LOCAL);
+const lw__typeForHints = leapwork.variables.get("typeForHints", leapwork.storage.LOCAL) as string;
+
 leapwork.configuration({
   timeoutMs: Number(
     leapwork.team.settings.get("timeoutMs")
@@ -108,3 +111,21 @@ await leapwork.step("Click the Status dropdown arrow to view the available optio
     // Click i
     await page.locator('.oxd-icon.bi-caret-up-fill').click();
 }, { action: "click", relativeXpath: ".//div/div[2]/div/div[1]/div[2]/i" });
+
+// ai-studio-step-id: pwyld3c200
+await leapwork.step("Click the Employee Name field labeled “Type for hints...”", async () => {
+    // Click textbox "Type for hints..."
+    await page.getByRole('textbox', { name: 'Type for hints...' }).click();
+}, { action: "click", relativeXpath: ".//div[2]/div/div[2]/div/div/input" });
+
+// ai-studio-step-id: pwzex3ob00
+await leapwork.step(`Fill the Employee Name field with "${lw__typeForHints}"`, async () => {
+    // Fill textbox "Type for hints..."
+    await page.getByRole('textbox', { name: 'Type for hints...' }).fill(String(lw__typeForHints));
+}, { action: "input", relativeXpath: ".//div[2]/div/div[2]/div/div[1]/input" });
+
+// ai-studio-step-id: pw1dp8ssi0
+await leapwork.step("Click the Password field on the OrangeHRM user form", async () => {
+    // Click textbox
+    await page.getByRole('textbox').nth(3).click();
+}, { action: "click", relativeXpath: ".//div[2]/div/div[1]/div/div[2]/input" });
