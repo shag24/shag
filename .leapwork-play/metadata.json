@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T07:16:13.736Z",
+  "generatedAt": "2026-12-07T07:17:09.316Z",
   "repo": {
     "connectorId": 159,
     "repoSlug": "shag24/shag",
@@ -12,6 +12,13 @@
     "name": "New team"
   },
   "tree": [
+    {
+      "assetId": 16947,
+      "displayId": "AG-1",
+      "name": "New agent",
+      "kind": "agent",
+      "repoPath": "AG-1-New-agent.agent.json"
+    },
     {
       "assetId": 16914,
       "displayId": "TC-1",
@@ -28,6 +35,14 @@
     }
   ],
   "files": [
+    {
+      "assetId": 16947,
+      "assetKind": "agent",
+      "displayId": "AG-1",
+      "name": "New agent",
+      "repoPath": "AG-1-New-agent.agent.json",
+      "parentAssetId": 16913
+    },
     {
       "assetId": 16914,
       "assetKind": "test-case",
