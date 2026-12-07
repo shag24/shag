@@ -39,6 +39,7 @@ await leapwork.step("Click the “Accept all” button to accept cookies on the 
     await page.getByRole('button', { name: 'Accept all' }).click();
 }, { action: "click", relativeXpath: "//*[@id=\"onetrust-accept-btn-handler\"]" });
 
+ // Click link "Platform"
 // ai-studio-step-id: pwzi0kis00
 await leapwork.step("Click the Platform link in the navigation menu", async () => {
     // Click link "Platform"
