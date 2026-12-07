@@ -78,3 +78,15 @@ await leapwork.step("Click the Reset button in the user search form", async () =
     // Click button "Reset"
     await page.getByRole('button', { name: 'Reset' }).click();
 }, { action: "click", relativeXpath: ".//div/div[1]/div[2]/form/div[2]/button[1]" });
+
+// ai-studio-step-id: pw1uf8dqc0
+await leapwork.step("Click the Status dropdown to view available options", async () => {
+    // Click i
+    await page.locator('.oxd-icon.bi-caret-up-fill.oxd-select-text--arrow').click();
+}, { action: "click", relativeXpath: ".//div/div[2]/div/div[1]/div[2]/i" });
+
+// ai-studio-step-id: pw1ha0hdn0
+await leapwork.step("Click the Reset button in the user search form", async () => {
+    // Click button "Reset"
+    await page.getByRole('button', { name: 'Reset' }).click();
+}, { action: "click", relativeXpath: ".//div/div[1]/div[2]/form/div[2]/button[1]" });
