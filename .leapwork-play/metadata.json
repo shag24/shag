@@ -1,48 +1,133 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T05:19:34.327Z",
+  "generatedAt": "2026-12-07T06:01:11.582Z",
   "repo": {
-    "connectorId": 157,
+    "connectorId": 158,
     "repoSlug": "shag24/shag",
     "baseBranch": "shag1"
   },
   "team": {
-    "assetId": 16437,
+    "assetId": 16705,
     "displayId": "TM-1",
-    "name": "QA-MCP-TEAM-CREATION"
+    "name": "QA-GIT-TEAM-CREATION"
   },
   "tree": [
     {
-      "assetId": 16443,
-      "displayId": "TC-3",
-      "name": "test case mcp - 2",
-      "kind": "test-case",
-      "repoPath": "TC-3-test-case-mcp-2.spec.ts"
+      "assetId": 16717,
+      "displayId": "FD-2",
+      "name": "Authorization and Workflow Access Controls",
+      "kind": "folder",
+      "children": [
+        {
+          "assetId": 16718,
+          "displayId": "TC-6",
+          "name": "Allow only authorized users to approve a submitted claim",
+          "kind": "test-case",
+          "repoPath": "Authorization and Workflow Access Controls/TC-6-Allow-only-authorized-users-to-approve-a-submitted-claim.spec.ts"
+        }
+      ]
     },
     {
-      "assetId": 16439,
-      "displayId": "TC-1",
-      "name": "test case mcp",
-      "kind": "test-case",
-      "repoPath": "TC-1-test-case-mcp.spec.ts"
+      "assetId": 16733,
+      "displayId": "FD-6",
+      "name": "Employee Directory",
+      "kind": "folder",
+      "children": [
+        {
+          "assetId": 16734,
+          "displayId": "TC-18",
+          "name": "Apply combined name, job-title, and location directory filters",
+          "kind": "test-case",
+          "repoPath": "Employee Directory/TC-18-Apply-combined-name,-job-title,-and-location-directory-filters.spec.ts"
+        }
+      ]
+    },
+    {
+      "assetId": 16737,
+      "displayId": "FD-7",
+      "name": "Leave Request and Approval Workflow",
+      "kind": "folder",
+      "children": [
+        {
+          "assetId": 16738,
+          "displayId": "TC-21",
+          "name": "Approve or reject a submitted leave request",
+          "kind": "test-case",
+          "repoPath": "Leave Request and Approval Workflow/TC-21-Approve-or-reject-a-submitted-leave-request.spec.ts"
+        }
+      ]
+    },
+    {
+      "assetId": 16758,
+      "displayId": "FD-11",
+      "name": "Recruitment Candidate Management",
+      "kind": "folder",
+      "children": [
+        {
+          "assetId": 16759,
+          "displayId": "TC-38",
+          "name": "Accept supported and reject invalid candidate resumes",
+          "kind": "test-case",
+          "repoPath": "Recruitment Candidate Management/TC-38-Accept-supported-and-reject-invalid-candidate-resumes.spec.ts"
+        }
+      ]
+    },
+    {
+      "assetId": 16767,
+      "displayId": "FD-13",
+      "name": "Timesheets, Attendance, and Time Reporting",
+      "kind": "folder",
+      "children": [
+        {
+          "assetId": 16768,
+          "displayId": "TC-45",
+          "name": "Approve and reject submitted timesheets",
+          "kind": "test-case",
+          "repoPath": "Timesheets, Attendance, and Time Reporting/TC-45-Approve-and-reject-submitted-timesheets.spec.ts"
+        }
+      ]
     }
   ],
   "files": [
     {
-      "assetId": 16439,
+      "assetId": 16718,
       "assetKind": "test-case",
-      "displayId": "TC-1",
-      "name": "test case mcp",
-      "repoPath": "TC-1-test-case-mcp.spec.ts",
-      "parentAssetId": 16437
+      "displayId": "TC-6",
+      "name": "Allow only authorized users to approve a submitted claim",
+      "repoPath": "Authorization and Workflow Access Controls/TC-6-Allow-only-authorized-users-to-approve-a-submitted-claim.spec.ts",
+      "parentAssetId": 16717
     },
     {
-      "assetId": 16443,
+      "assetId": 16734,
       "assetKind": "test-case",
-      "displayId": "TC-3",
-      "name": "test case mcp - 2",
-      "repoPath": "TC-3-test-case-mcp-2.spec.ts",
-      "parentAssetId": 16437
+      "displayId": "TC-18",
+      "name": "Apply combined name, job-title, and location directory filters",
+      "repoPath": "Employee Directory/TC-18-Apply-combined-name,-job-title,-and-location-directory-filters.spec.ts",
+      "parentAssetId": 16733
+    },
+    {
+      "assetId": 16738,
+      "assetKind": "test-case",
+      "displayId": "TC-21",
+      "name": "Approve or reject a submitted leave request",
+      "repoPath": "Leave Request and Approval Workflow/TC-21-Approve-or-reject-a-submitted-leave-request.spec.ts",
+      "parentAssetId": 16737
+    },
+    {
+      "assetId": 16759,
+      "assetKind": "test-case",
+      "displayId": "TC-38",
+      "name": "Accept supported and reject invalid candidate resumes",
+      "repoPath": "Recruitment Candidate Management/TC-38-Accept-supported-and-reject-invalid-candidate-resumes.spec.ts",
+      "parentAssetId": 16758
+    },
+    {
+      "assetId": 16768,
+      "assetKind": "test-case",
+      "displayId": "TC-45",
+      "name": "Approve and reject submitted timesheets",
+      "repoPath": "Timesheets, Attendance, and Time Reporting/TC-45-Approve-and-reject-submitted-timesheets.spec.ts",
+      "parentAssetId": 16767
     }
   ]
 }
