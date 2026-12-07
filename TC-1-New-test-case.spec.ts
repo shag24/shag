@@ -109,9 +109,4 @@ await leapwork.step("Click the Status dropdown arrow to view the available optio
     await page.locator('.oxd-icon.bi-caret-up-fill').click();
 }, { action: "click", relativeXpath: ".//div/div[2]/div/div[1]/div[2]/i" });
 
-44444444444444444
-444444444444444444444444444444444444444444444
-44444444444444444444444444444
-444444444444444444444444444
-
-
+4
