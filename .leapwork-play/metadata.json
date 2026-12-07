@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T06:11:52.424Z",
+  "generatedAt": "2026-12-07T07:16:13.736Z",
   "repo": {
     "connectorId": 159,
     "repoSlug": "shag24/shag",
@@ -18,6 +18,13 @@
       "name": "New test case",
       "kind": "test-case",
       "repoPath": "TC-1-New-test-case.spec.ts"
+    },
+    {
+      "assetId": 16945,
+      "displayId": "TS-1",
+      "name": "New typescript",
+      "kind": "typescript",
+      "repoPath": "TS-1-New-typescript.ts"
     }
   ],
   "files": [
@@ -27,6 +34,14 @@
       "displayId": "TC-1",
       "name": "New test case",
       "repoPath": "TC-1-New-test-case.spec.ts",
+      "parentAssetId": 16913
+    },
+    {
+      "assetId": 16945,
+      "assetKind": "typescript",
+      "displayId": "TS-1",
+      "name": "New typescript",
+      "repoPath": "TS-1-New-typescript.ts",
       "parentAssetId": 16913
     }
   ]
