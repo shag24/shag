@@ -45,6 +45,7 @@ await leapwork.step("Click the Platform link in the navigation menu", async () =
     await page.getByRole('link', { name: 'Platform', exact: true }).click();
 }, { action: "click", relativeXpath: ".//nav/div/ul/li[1]/div/a" });
 
+//solution
 // ai-studio-step-id: pw1p25qsn0
 await leapwork.step("Click SOLUTIONS in the main navigation menu", async () => {
     // Click link "SOLUTIONS"
