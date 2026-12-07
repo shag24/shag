@@ -1,94 +1,56 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T11:35:33.131Z",
+  "generatedAt": "2026-12-07T13:21:33.234Z",
   "repo": {
-    "connectorId": 162,
+    "connectorId": 158,
     "repoSlug": "shag24/shag",
     "baseBranch": "feature/2050"
   },
   "team": {
-    "assetId": 13356,
+    "assetId": 16705,
     "displayId": "TM-1",
-    "name": "My Team"
+    "name": "QA-GIT-TEAM-CREATION"
   },
   "tree": [
     {
-      "assetId": 13357,
-      "displayId": "FD-1",
-      "name": "Demo Assets",
+      "assetId": 16733,
+      "displayId": "FD-6",
+      "name": "Employee Directory",
       "kind": "folder",
       "children": [
         {
-          "assetId": 13359,
-          "displayId": "TC-1",
-          "name": "Getting started test case",
+          "assetId": 16877,
+          "displayId": "TC-118",
+          "name": "Apply combined name, job-title, and location directory filters",
           "kind": "test-case",
-          "repoPath": "Demo Assets/TC-1-Getting-started-test-case.spec.ts"
+          "repoPath": "Employee Directory/TC-118-Apply-combined-name,-job-title,-and-location-directory-filters.spec.ts"
         },
         {
-          "assetId": 13360,
-          "displayId": "AG-1",
-          "name": "New agent",
-          "kind": "agent",
-          "repoPath": "Demo Assets/AG-1-New-agent.agent.json"
-        }
-      ]
-    },
-    {
-      "assetId": 16350,
-      "displayId": "FD-2",
-      "name": "New folder",
-      "kind": "folder",
-      "children": [
-        {
-          "assetId": 16354,
-          "displayId": "TC-3",
-          "name": "New test case",
+          "assetId": 16827,
+          "displayId": "TC-68",
+          "name": "Apply combined name, job-title, and location directory filters",
           "kind": "test-case",
-          "repoPath": "New folder/TC-3-New-test-case.spec.ts"
-        },
-        {
-          "assetId": 16370,
-          "displayId": "TC-4",
-          "name": "New test login",
-          "kind": "test-case",
-          "repoPath": "New folder/TC-4-New-test-login.spec.ts"
+          "repoPath": "Employee Directory/TC-68-Apply-combined-name,-job-title,-and-location-directory-filters.spec.ts"
         }
       ]
     }
   ],
   "files": [
     {
-      "assetId": 13360,
-      "assetKind": "agent",
-      "displayId": "AG-1",
-      "name": "New agent",
-      "repoPath": "Demo Assets/AG-1-New-agent.agent.json",
-      "parentAssetId": 13357
+      "assetId": 16877,
+      "assetKind": "test-case",
+      "displayId": "TC-118",
+      "name": "Apply combined name, job-title, and location directory filters",
+      "repoPath": "Employee Directory/TC-118-Apply-combined-name,-job-title,-and-location-directory-filters.spec.ts",
+      "parentAssetId": 16733
     },
     {
-      "assetId": 13359,
+      "assetId": 16827,
       "assetKind": "test-case",
-      "displayId": "TC-1",
-      "name": "Getting started test case",
-      "repoPath": "Demo Assets/TC-1-Getting-started-test-case.spec.ts",
-      "parentAssetId": 13357
-    },
-    {
-      "assetId": 16354,
-      "assetKind": "test-case",
-      "displayId": "TC-3",
-      "name": "New test case",
-      "repoPath": "New folder/TC-3-New-test-case.spec.ts",
-      "parentAssetId": 16350
-    },
-    {
-      "assetId": 16370,
-      "assetKind": "test-case",
-      "displayId": "TC-4",
-      "name": "New test login",
-      "repoPath": "New folder/TC-4-New-test-login.spec.ts",
-      "parentAssetId": 16350
+      "displayId": "TC-68",
+      "name": "Apply combined name, job-title, and location directory filters",
+      "repoPath": "Employee Directory/TC-68-Apply-combined-name,-job-title,-and-location-directory-filters.spec.ts",
+      "parentAssetId": 16733
     }
   ]
 }
