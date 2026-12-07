@@ -66,3 +66,15 @@ await leapwork.step("Click the Admin menu item", async () => {
     // Click span
     await page.getByRole('link', { name: 'Admin' }).click();
 }, { action: "click", relativeXpath: ".//nav[@aria-label=\"Sidepanel\"]/div[2]/ul/li[1]/a/span" });
+
+// ai-studio-step-id: pwoj6j3i00
+await leapwork.step("Click the User Role dropdown labeled \"-- Select --\"", async () => {
+    // Click i
+    await page.locator('.oxd-icon.bi-caret-up-fill.oxd-select-text--arrow').click();
+}, { action: "click", relativeXpath: ".//div/div[2]/div/div[1]/div[2]/i" });
+
+// ai-studio-step-id: pwqfgw0900
+await leapwork.step("Click the Reset button in the user search form", async () => {
+    // Click button "Reset"
+    await page.getByRole('button', { name: 'Reset' }).click();
+}, { action: "click", relativeXpath: ".//div/div[1]/div[2]/form/div[2]/button[1]" });
