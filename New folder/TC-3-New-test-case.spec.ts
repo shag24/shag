@@ -70,7 +70,7 @@ await leapwork.step("Click the Login button on the OrangeHRM login form", async 
     await page.getByRole('button', { name: 'Login' }).click();
 }, { action: "click", relativeXpath: ".//div/div[2]/div[2]/form/div[3]/button" });
 
-// login button
+// admin
 // ai-studio-step-id: pw1xlm62o0
 await leapwork.step("Click the Admin link in the main navigation menu", async () => {
     // Click span
