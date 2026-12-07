@@ -1,33 +1,56 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T06:11:52.424Z",
+  "generatedAt": "2026-12-07T12:16:00.480Z",
   "repo": {
-    "connectorId": 159,
+    "connectorId": 158,
     "repoSlug": "shag24/shag",
-    "baseBranch": "shag1"
+    "baseBranch": "test/20250"
   },
   "team": {
-    "assetId": 16913,
+    "assetId": 16705,
     "displayId": "TM-1",
-    "name": "New team"
+    "name": "QA-GIT-TEAM-CREATION"
   },
   "tree": [
     {
-      "assetId": 16914,
-      "displayId": "TC-1",
-      "name": "New test case",
-      "kind": "test-case",
-      "repoPath": "TC-1-New-test-case.spec.ts"
+      "assetId": 16758,
+      "displayId": "FD-11",
+      "name": "Recruitment Candidate Management",
+      "kind": "folder",
+      "children": [
+        {
+          "assetId": 16897,
+          "displayId": "TC-138",
+          "name": "Accept supported and reject invalid candidate resumes",
+          "kind": "test-case",
+          "repoPath": "Recruitment Candidate Management/TC-138-Accept-supported-and-reject-invalid-candidate-resumes.spec.ts"
+        },
+        {
+          "assetId": 16847,
+          "displayId": "TC-88",
+          "name": "Accept supported and reject invalid candidate resumes",
+          "kind": "test-case",
+          "repoPath": "Recruitment Candidate Management/TC-88-Accept-supported-and-reject-invalid-candidate-resumes.spec.ts"
+        }
+      ]
     }
   ],
   "files": [
     {
-      "assetId": 16914,
+      "assetId": 16897,
       "assetKind": "test-case",
-      "displayId": "TC-1",
-      "name": "New test case",
-      "repoPath": "TC-1-New-test-case.spec.ts",
-      "parentAssetId": 16913
+      "displayId": "TC-138",
+      "name": "Accept supported and reject invalid candidate resumes",
+      "repoPath": "Recruitment Candidate Management/TC-138-Accept-supported-and-reject-invalid-candidate-resumes.spec.ts",
+      "parentAssetId": 16758
+    },
+    {
+      "assetId": 16847,
+      "assetKind": "test-case",
+      "displayId": "TC-88",
+      "name": "Accept supported and reject invalid candidate resumes",
+      "repoPath": "Recruitment Candidate Management/TC-88-Accept-supported-and-reject-invalid-candidate-resumes.spec.ts",
+      "parentAssetId": 16758
     }
   ]
 }
