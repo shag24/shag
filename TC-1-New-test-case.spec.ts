@@ -1,0 +1,68 @@
+import { leapwork } from "./leapwork";
+
+leapwork.variables.set("username", "Admin", leapwork.storage.LOCAL);
+const lw__username = leapwork.variables.get("username", leapwork.storage.LOCAL) as string;
+
+leapwork.configuration({
+  timeoutMs: Number(
+    leapwork.team.settings.get("timeoutMs")
+    ?? leapwork.workspace.settings.get("timeoutMs")
+  ) || 5000,
+  enableSelfHeal:
+    (leapwork.team.settings.get("enableSelfHeal")
+      ?? leapwork.workspace.settings.get("enableSelfHeal")) !== "false",
+  enableXpath:
+    (leapwork.team.settings.get("enableXpath")
+      ?? leapwork.workspace.settings.get("enableXpath")) !== "false",
+  chromiumArgs:
+    leapwork.team.settings.get("chromiumArgs")
+      ?? leapwork.workspace.settings.get("chromiumArgs")
+      ?? ["--deny-permission-prompts",
+          "--disable-notifications"
+        ],
+  chromiumPrefs: leapwork.team.settings.get("chromiumPrefs")
+      ?? leapwork.workspace.settings.get("chromiumPrefs")
+      ?? { "credentials_enable_service": false,
+          "profile":
+          {
+            "password_manager_enabled": false,
+            "password_manager_leak_detection": false
+          }
+        },
+});
+
+// ai-studio-step-id: pwdfp18o00
+await leapwork.step("Click the Username field on the OrangeHRM login page", async () => {
+    // Click textbox "Username"
+    await page.getByRole('textbox', { name: 'Username' }).click();
+}, { action: "click", relativeXpath: ".//div[2]/form/div[1]/div/div[2]/input[@name=\"username\"]" });
+
+// ai-studio-step-id: pw1gavnhz0
+await leapwork.step(`Fill the Username field with "${lw__username}" on the OrangeHRM login page`, async () => {
+    // Fill textbox "Username"
+    await page.getByRole('textbox', { name: 'Username' }).fill(String(lw__username));
+}, { action: "input", relativeXpath: ".//div[2]/form/div[1]/div/div[2]/input[@name=\"username\"]" });
+
+// ai-studio-step-id: pwylzwa200
+await leapwork.step("Click the Password field on the OrangeHRM login form", async () => {
+    // Click textbox "Password"
+    await page.getByRole('textbox', { name: 'Password' }).click();
+}, { action: "click", relativeXpath: ".//div[2]/form/div[2]/div/div[2]/input[@name=\"password\"]" });
+
+// ai-studio-step-id: pwcvpm3900
+await leapwork.step("Fill the Password field with the user's password", async () => {
+    // Fill textbox "Password"
+    await page.getByRole('textbox', { name: 'Password' }).fill(leapwork.variables.getSecret("pwd_esOTHJ33"));
+}, { action: "input", relativeXpath: ".//div[2]/form/div[2]/div/div[2]/input[@name=\"password\"]" });
+
+// ai-studio-step-id: pwmex3ew00
+await leapwork.step("Click the Login button on the OrangeHRM login form", async () => {
+    // Click button "Login"
+    await page.getByRole('button', { name: 'Login' }).click();
+}, { action: "click", relativeXpath: ".//div/div[2]/div[2]/form/div[3]/button" });
+
+// ai-studio-step-id: pw110ecx50
+await leapwork.step("Click the Admin menu item", async () => {
+    // Click span
+    await page.getByRole('link', { name: 'Admin' }).click();
+}, { action: "click", relativeXpath: ".//nav[@aria-label=\"Sidepanel\"]/div[2]/ul/li[1]/a/span" });
