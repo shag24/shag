@@ -1,0 +1,4 @@
+{
+  "agent_definition": "",
+  "typescript_code": "\n\n// <ai-studio-trigger key=\"event-subscriber-system.asset.created-registration-290\">\nagent.registerEventSubscriber(\"system.asset.created\", async (context) => {\n    // Agent event trigger\n    // Handle the event here.\n});\n// </ai-studio-trigger>\n"
+}
