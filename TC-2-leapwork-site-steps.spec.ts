@@ -137,9 +137,10 @@ await leapwork.step(`Fill the Company Name field with "${lw__companyName}"`, asy
     await page.getByRole('textbox', { name: 'Company Name*' }).fill(String(lw__companyName));
 }, { action: "input", relativeXpath: "//*[@id=\"7fd07d07-2d22-43e3-a0aa-f19c94a7bc60-1944933671054-input\"]" });
 
+ // Click textbox "Job Title*"
 // ai-studio-step-id: pw12w513y0
 await leapwork.step("Click the Job Title field in the demo booking form", async () => {
-    // Click textbox "Job Title*"
+   
     await page.getByRole('textbox', { name: 'Job Title*' }).click();
 }, { action: "click", relativeXpath: "//*[@id=\"7fd07d07-2d22-43e3-a0aa-f19c94a7bc60-3104215963590-input\"]" });
 
