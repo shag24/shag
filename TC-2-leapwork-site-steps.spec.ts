@@ -109,6 +109,7 @@ await leapwork.step(`Fill the Last Name field with "${lw__lastName}" on the Book
     await page.getByRole('textbox', { name: 'Last Name*' }).fill(String(lw__lastName));
 }, { action: "input", relativeXpath: "//*[@id=\"7fd07d07-2d22-43e3-a0aa-f19c94a7bc60-5-input\"]" });
 
+// Click textbox "Email*"
 // ai-studio-step-id: pw1peyckh0
 await leapwork.step("Click the Email field in the Book Your Personalized Demo form", async () => {
     
@@ -117,7 +118,7 @@ await leapwork.step("Click the Email field in the Book Your Personalized Demo fo
 
 // ai-studio-step-id: pw1mq59410
 await leapwork.step(`Fill the Email field with "${lw__email}" on the Book a Demo form`, async () => {
-    // Fill textbox "Email*"
+    
     await page.getByRole('textbox', { name: 'Email*' }).fill(String(lw__email));
 }, { action: "input", relativeXpath: "//*[@id=\"7fd07d07-2d22-43e3-a0aa-f19c94a7bc60-3-input\"]" });
 
