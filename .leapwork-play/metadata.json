@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T07:26:54.762Z",
+  "generatedAt": "2026-12-10T08:07:35.419Z",
   "repo": {
     "connectorId": 894,
     "repoSlug": "shag24/shag",
@@ -24,6 +24,13 @@
           "name": "Getting started test case",
           "kind": "test-case",
           "repoPath": "Demo Assets/TC-1-Getting-started-test-case.spec.ts"
+        },
+        {
+          "assetId": 67723,
+          "displayId": "TC-3",
+          "name": "New test case",
+          "kind": "test-case",
+          "repoPath": "Demo Assets/TC-3-New-test-case.spec.ts"
         }
       ]
     },
@@ -42,6 +49,14 @@
       "displayId": "TC-1",
       "name": "Getting started test case",
       "repoPath": "Demo Assets/TC-1-Getting-started-test-case.spec.ts",
+      "parentAssetId": 67649
+    },
+    {
+      "assetId": 67723,
+      "assetKind": "test-case",
+      "displayId": "TC-3",
+      "name": "New test case",
+      "repoPath": "Demo Assets/TC-3-New-test-case.spec.ts",
       "parentAssetId": 67649
     },
     {
