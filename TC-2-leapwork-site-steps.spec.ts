@@ -81,9 +81,10 @@ await leapwork.step("Click the BOOK A DEMO link in the website header", async ()
     await page.getByRole('link', { name: 'BOOK A DEMO', exact: true }).click();
 }, { action: "click", relativeXpath: ".//div/div/div[3]/div[3]/a/span" });
 
+// Click textbox "First Name*"
 // ai-studio-step-id: pwnjuu3b00
 await leapwork.step("Click the First Name field in the demo booking form", async () => {
-    // Click textbox "First Name*"
+    
     await page.getByRole('textbox', { name: 'First Name*' }).click();
 }, { action: "click", relativeXpath: "//*[@id=\"7fd07d07-2d22-43e3-a0aa-f19c94a7bc60-6-input\"]" });
 
