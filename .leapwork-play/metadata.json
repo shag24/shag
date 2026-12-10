@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T07:19:07.156Z",
+  "generatedAt": "2026-12-10T07:26:54.762Z",
   "repo": {
     "connectorId": 894,
     "repoSlug": "shag24/shag",
@@ -30,9 +30,9 @@
     {
       "assetId": 67656,
       "displayId": "TC-2",
-      "name": "New test case",
+      "name": "leapwork site steps",
       "kind": "test-case",
-      "repoPath": "TC-2-New-test-case.spec.ts"
+      "repoPath": "TC-2-leapwork-site-steps.spec.ts"
     }
   ],
   "files": [
@@ -48,8 +48,8 @@
       "assetId": 67656,
       "assetKind": "test-case",
       "displayId": "TC-2",
-      "name": "New test case",
-      "repoPath": "TC-2-New-test-case.spec.ts",
+      "name": "leapwork site steps",
+      "repoPath": "TC-2-leapwork-site-steps.spec.ts",
       "parentAssetId": 67648
     }
   ]
