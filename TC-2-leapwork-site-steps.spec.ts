@@ -74,6 +74,7 @@ await leapwork.step("Click the KNOWLEDGE HUB link in the navigation menu", async
     await page.getByRole('link', { name: 'KNOWLEDGE HUB' }).click();
 }, { action: "click", relativeXpath: ".//nav/div/ul/li[4]/div/a" });
 
+// Click span
 // ai-studio-step-id: pwvc1axg00
 await leapwork.step("Click the BOOK A DEMO link in the website header", async () => {
     // Click span
