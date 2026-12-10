@@ -1,33 +1,56 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T06:11:52.424Z",
+  "generatedAt": "2026-12-10T07:19:07.156Z",
   "repo": {
-    "connectorId": 159,
+    "connectorId": 894,
     "repoSlug": "shag24/shag",
-    "baseBranch": "shag1"
+    "baseBranch": "stg/1012"
   },
   "team": {
-    "assetId": 16913,
+    "assetId": 67648,
     "displayId": "TM-1",
-    "name": "New team"
+    "name": "My Team"
   },
   "tree": [
     {
-      "assetId": 16914,
-      "displayId": "TC-1",
+      "assetId": 67649,
+      "displayId": "FD-1",
+      "name": "Demo Assets",
+      "kind": "folder",
+      "children": [
+        {
+          "assetId": 67651,
+          "displayId": "TC-1",
+          "name": "Getting started test case",
+          "kind": "test-case",
+          "repoPath": "Demo Assets/TC-1-Getting-started-test-case.spec.ts"
+        }
+      ]
+    },
+    {
+      "assetId": 67656,
+      "displayId": "TC-2",
       "name": "New test case",
       "kind": "test-case",
-      "repoPath": "TC-1-New-test-case.spec.ts"
+      "repoPath": "TC-2-New-test-case.spec.ts"
     }
   ],
   "files": [
     {
-      "assetId": 16914,
+      "assetId": 67651,
       "assetKind": "test-case",
       "displayId": "TC-1",
+      "name": "Getting started test case",
+      "repoPath": "Demo Assets/TC-1-Getting-started-test-case.spec.ts",
+      "parentAssetId": 67649
+    },
+    {
+      "assetId": 67656,
+      "assetKind": "test-case",
+      "displayId": "TC-2",
       "name": "New test case",
-      "repoPath": "TC-1-New-test-case.spec.ts",
-      "parentAssetId": 16913
+      "repoPath": "TC-2-New-test-case.spec.ts",
+      "parentAssetId": 67648
     }
   ]
 }
