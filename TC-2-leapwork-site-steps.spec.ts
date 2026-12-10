@@ -165,8 +165,9 @@ await leapwork.step(`Fill the Country/Region field with "${lw__countryRegion}" o
     await page.getByRole('textbox', { name: 'Country/Region*' }).fill(String(lw__countryRegion));
 }, { action: "input", relativeXpath: "//*[@id=\"7fd07d07-2d22-43e3-a0aa-f19c94a7bc60-2821831084213-input\"]" });
 
+  // Check checkbox "I agree to receive other communications from Leapwork."
 // ai-studio-step-id: pw177vnvm0
 await leapwork.step("Set \"I agree to receive other communications from Leapwork.\" checkbox", async () => {
-    // Check checkbox "I agree to receive other communications from Leapwork."
+  
     await page.getByRole('checkbox', { name: 'I agree to receive other' }).check();
 }, { action: "click", relativeXpath: "//*[@id=\"7fd07d07-2d22-43e3-a0aa-f19c94a7bc60-2904389707373-ic-3588809608-cc-input\"]" });
