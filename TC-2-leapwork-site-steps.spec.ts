@@ -144,15 +144,16 @@ await leapwork.step("Click the Job Title field in the demo booking form", async 
     await page.getByRole('textbox', { name: 'Job Title*' }).click();
 }, { action: "click", relativeXpath: "//*[@id=\"7fd07d07-2d22-43e3-a0aa-f19c94a7bc60-3104215963590-input\"]" });
 
+// Fill textbox "Job Title*"
 // ai-studio-step-id: pw1htrhpn0
 await leapwork.step(`Fill the Job Title field with "${lw__jobTitle}" on the Book a Demo form`, async () => {
-    // Fill textbox "Job Title*"
+    
     await page.getByRole('textbox', { name: 'Job Title*' }).fill(String(lw__jobTitle));
 }, { action: "input", relativeXpath: "//*[@id=\"7fd07d07-2d22-43e3-a0aa-f19c94a7bc60-3104215963590-input\"]" });
 
 // ai-studio-step-id: pw7dou5u00
 await leapwork.step("Click the Country/Region field in the demo booking form", async () => {
-    // Click textbox "Country/Region*"
+   
     await page.getByRole('textbox', { name: 'Country/Region*' }).click();
 }, { action: "click", relativeXpath: "//*[@id=\"7fd07d07-2d22-43e3-a0aa-f19c94a7bc60-2821831084213-input\"]" });
 
