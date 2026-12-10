@@ -46,9 +46,10 @@ leapwork.configuration({
         },
 });
 
+// Click button "Accept all"
 // ai-studio-step-id: pwf95ma800
 await leapwork.step("Click the “Accept all” button to accept cookies", async () => {
-    // Click button "Accept all"
+    
     await page.getByRole('button', { name: 'Accept all' }).click();
 }, { action: "click", relativeXpath: "//*[@id=\"onetrust-accept-btn-handler\"]" });
 
