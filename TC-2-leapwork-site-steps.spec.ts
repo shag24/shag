@@ -172,7 +172,7 @@ await leapwork.step("Set \"I agree to receive other communications from Leapwork
     await page.getByRole('checkbox', { name: 'I agree to receive other' }).check();
 }, { action: "click", relativeXpath: "//*[@id=\"7fd07d07-2d22-43e3-a0aa-f19c94a7bc60-2904389707373-ic-3588809608-cc-input\"]" });
 
-// Leapwork // Leapwork // Leapwork 
+// Leapwork // Leapwork // Leapwork // Leapwork // Leapwork // Leapwork // Leapwork 
 // Leapwork
 // Leapwork
 // Leapwork
