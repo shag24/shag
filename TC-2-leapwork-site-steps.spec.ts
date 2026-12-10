@@ -116,6 +116,7 @@ await leapwork.step("Click the Email field in the Book Your Personalized Demo fo
     await page.getByRole('textbox', { name: 'Email*' }).click();
 }, { action: "click", relativeXpath: "//*[@id=\"7fd07d07-2d22-43e3-a0aa-f19c94a7bc60-3-input\"]" });
 
+// Fill textbox "Email*"
 // ai-studio-step-id: pw1mq59410
 await leapwork.step(`Fill the Email field with "${lw__email}" on the Book a Demo form`, async () => {
     
