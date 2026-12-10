@@ -60,11 +60,13 @@ await leapwork.step("Click the SOLUTIONS link in the navigation menu", async () 
     await page.getByRole('link', { name: 'SOLUTIONS', exact: true }).click();
 }, { action: "click", relativeXpath: ".//nav/div/ul/li[2]/div/a" });
 
+ // Click link "CUSTOMER STORIES"
 // ai-studio-step-id: pw163oeik0
 await leapwork.step("Click the CUSTOMER STORIES link in the navigation menu", async () => {
-    // Click link "CUSTOMER STORIES"
+   
     await page.getByRole('link', { name: 'CUSTOMER STORIES', exact: true }).click();
 }, { action: "click", relativeXpath: ".//nav/div/ul/li[3]/div/a" });
+
 
 // ai-studio-step-id: pwupquid00
 await leapwork.step("Click the KNOWLEDGE HUB link in the navigation menu", async () => {
