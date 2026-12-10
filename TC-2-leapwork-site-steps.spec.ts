@@ -67,10 +67,10 @@ await leapwork.step("Click the CUSTOMER STORIES link in the navigation menu", as
     await page.getByRole('link', { name: 'CUSTOMER STORIES', exact: true }).click();
 }, { action: "click", relativeXpath: ".//nav/div/ul/li[3]/div/a" });
 
-
+ // Click link "KNOWLEDGE HUB"
 // ai-studio-step-id: pwupquid00
 await leapwork.step("Click the KNOWLEDGE HUB link in the navigation menu", async () => {
-    // Click link "KNOWLEDGE HUB"
+   
     await page.getByRole('link', { name: 'KNOWLEDGE HUB' }).click();
 }, { action: "click", relativeXpath: ".//nav/div/ul/li[4]/div/a" });
 
