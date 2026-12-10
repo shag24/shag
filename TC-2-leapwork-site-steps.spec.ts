@@ -130,6 +130,7 @@ await leapwork.step("Click the Company Name* field in the demo booking form", as
     await page.getByRole('textbox', { name: 'Company Name*' }).click();
 }, { action: "click", relativeXpath: "//*[@id=\"7fd07d07-2d22-43e3-a0aa-f19c94a7bc60-1944933671054-input\"]" });
 
+
 // ai-studio-step-id: pwq29rvv00
 await leapwork.step(`Fill the Company Name field with "${lw__companyName}"`, async () => {
    
