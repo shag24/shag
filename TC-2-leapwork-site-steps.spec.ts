@@ -97,7 +97,7 @@ await leapwork.step(`Fill the First Name field with "${lw__firstName}" on the Bo
 
 // ai-studio-step-id: pw1sdq4100
 await leapwork.step("Click the Last Name field in the Book a Demo form", async () => {
-    // Click textbox "Last Name*"
+   
     await page.getByRole('textbox', { name: 'Last Name*' }).click();
 }, { action: "click", relativeXpath: "//*[@id=\"7fd07d07-2d22-43e3-a0aa-f19c94a7bc60-5-input\"]" });
 
