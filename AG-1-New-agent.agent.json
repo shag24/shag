@@ -1,4 +1,4 @@
 {
   "agent_definition": "",
-  "typescript_code": "\n\n// <ai-studio-trigger key=\"api-endpoint-Agent api trigger\">\nagent.registerApiTrigger(\"Agent api trigger\", { endpointSuffix: \"api-trigger-0674\", method: \"POST\" }, async (context) => {\n    // Handle the API request here.\n});\n// </ai-studio-trigger>\n"
+  "typescript_code": "\n\n// <ai-studio-trigger key=\"api-endpoint-Agent api trigger\">\nagent.registerApiTrigger(\"Agent api trigger\", { endpointSuffix: \"api-trigger-0674\", method: \"POST\" }, async (context) => {\n    // Handle the API request here.\n});\n// </ai-studio-trigger>\n\n\n\n// <ai-studio-trigger key=\"api-endpoint-Agent api trigger\">\nagent.registerApiTrigger(\"Agent api trigger\", { endpointSuffix: \"api-trigger-0674\", method: \"POST\" }, async (context) => {\n    // Handle the API request here.\n});\n// </ai-studio-trigger>"
 }
