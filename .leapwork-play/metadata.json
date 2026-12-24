@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T07:46:28.514Z",
+  "generatedAt": "2026-12-24T06:22:17.714Z",
   "repo": {
     "connectorId": 894,
     "repoSlug": "shag24/shag",
@@ -42,11 +42,47 @@
       ]
     },
     {
+      "assetId": 72268,
+      "displayId": "FD-3",
+      "name": "Recorder Updates",
+      "kind": "folder",
+      "children": [
+        {
+          "assetId": 72270,
+          "displayId": "TS-4",
+          "name": "Salesforce adapter (Patch Version)",
+          "kind": "typescript",
+          "repoPath": "Recorder Updates/TS-4-Salesforce-adapter-(Patch-Version).ts"
+        }
+      ]
+    },
+    {
       "assetId": 67656,
       "displayId": "TC-2",
       "name": "leapwork site steps",
       "kind": "test-case",
       "repoPath": "TC-2-leapwork-site-steps.spec.ts"
+    },
+    {
+      "assetId": 71004,
+      "displayId": "TC-4",
+      "name": "New test case",
+      "kind": "test-case",
+      "repoPath": "TC-4-New-test-case.spec.ts"
+    },
+    {
+      "assetId": 71016,
+      "displayId": "TC-5",
+      "name": "New test case",
+      "kind": "test-case",
+      "repoPath": "TC-5-New-test-case.spec.ts"
+    },
+    {
+      "assetId": 72271,
+      "displayId": "TC-6",
+      "name": "New test case",
+      "kind": "test-case",
+      "repoPath": "TC-6-New-test-case.spec.ts"
     }
   ],
   "files": [
@@ -75,11 +111,43 @@
       "parentAssetId": 67649
     },
     {
+      "assetId": 72270,
+      "assetKind": "typescript",
+      "displayId": "TS-4",
+      "name": "Salesforce adapter (Patch Version)",
+      "repoPath": "Recorder Updates/TS-4-Salesforce-adapter-(Patch-Version).ts",
+      "parentAssetId": 72268
+    },
+    {
       "assetId": 67656,
       "assetKind": "test-case",
       "displayId": "TC-2",
       "name": "leapwork site steps",
       "repoPath": "TC-2-leapwork-site-steps.spec.ts",
+      "parentAssetId": 67648
+    },
+    {
+      "assetId": 71004,
+      "assetKind": "test-case",
+      "displayId": "TC-4",
+      "name": "New test case",
+      "repoPath": "TC-4-New-test-case.spec.ts",
+      "parentAssetId": 67648
+    },
+    {
+      "assetId": 71016,
+      "assetKind": "test-case",
+      "displayId": "TC-5",
+      "name": "New test case",
+      "repoPath": "TC-5-New-test-case.spec.ts",
+      "parentAssetId": 67648
+    },
+    {
+      "assetId": 72271,
+      "assetKind": "test-case",
+      "displayId": "TC-6",
+      "name": "New test case",
+      "repoPath": "TC-6-New-test-case.spec.ts",
       "parentAssetId": 67648
     }
   ]
